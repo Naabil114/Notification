@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1074683913362",
+    "project_id": "fcm-notification-62751",
+    "storage_bucket": "fcm-notification-62751.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1074683913362:android:3a9ee03427b8127117724b",
+        "android_client_info": {
+          "package_name": "com.example.notification"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAp9RmJ7XmDSHxbzelJI_BswDTSuEQNLlQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
